@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-hand: "Caveat", cursive;
+}
+
+:root {
+  --ck-cream: #FAF6F0;
+  --ck-card: #FDFBF7;
+  --ck-linen: #F5EFE6;
+  --ck-sand: #EFE7DC;
+  --ck-espresso: #3D281D;
+  --ck-espresso-hover: #2A1A12;
+  --ck-muted: #7C6B5F;
+  --ck-border: #E6DDD0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--ck-cream);
+  color: var(--ck-espresso);
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-handwritten {
+  font-family: var(--font-hand);
+}
+
+.polaroid-frame {
+  background: #FFFFFF;
+  padding: 5px;
+  border: 1px solid #EAE2D6;
+}
+
+.card-editorial {
+  background-color: var(--ck-card);
+  border: 1px solid var(--ck-border);
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@layer components {
+  .ck-container {
+    @apply max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .ck-page {
+    @apply max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 space-y-8 sm:space-y-10;
+  }
+
+  .ck-page-compact {
+    @apply max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 space-y-6 sm:space-y-8;
+  }
+
+  .ck-empty-state {
+    @apply max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16 text-center space-y-4;
+  }
+}
